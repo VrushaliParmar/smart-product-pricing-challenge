@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+optuna
+nltk
+scipy
+joblib
+wordcloud
+matplotlib
+seaborn
+sentence-transformers
